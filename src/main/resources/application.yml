@@ -1,0 +1,25 @@
+﻿server:
+  port: 8081
+  servlet:
+    context-path: /api
+langchain4j:
+  community:
+    dashscope:
+      # 流失模型
+      streaming-chat-model:
+        model-name: qwen-max
+        api-key:
+      chat-model:
+        model-name: qwen-max
+        api-key: your api key
+      embedding-model:
+        model-name: text-embedding-v4
+        api-key: your api key
+spring:
+  # MongoDB
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/chat_memory_db?charset=UTF-8
+mcp:
+  web-search:
+    api-key: your api key
